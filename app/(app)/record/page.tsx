@@ -542,7 +542,7 @@ function RecordContent() {
                         <button
                           type="button"
                           onClick={() => addSet(exIdx)}
-                          className="flex items-center gap-1.5 text-xs text-zinc-400 dark:text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
+                          className="flex w-fit self-start items-center gap-1.5 text-xs text-zinc-400 dark:text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
                         >
                           <Plus className="w-3.5 h-3.5" />
                           セット追加
